@@ -18,14 +18,10 @@ Aplicativo Android para cadastrar tarefas do dia a dia e receber **notificaçõe
 ## 📱 Demonstração
 
 <div align="center">
-
-<!-- 👉 COLE SEU PRINT AQUI: substitua o link abaixo pelo caminho/URL da sua imagem -->
-<img src="docs/screenshot.png" alt="Tela do AppTarefas" width="320" />
+  <img width="264" height="601" alt="image" src="https://github.com/user-attachments/assets/d3f75ad5-0e07-48e0-946c-4d3db2da3204" />
+  <img width="264" height="600" alt="image" src="https://github.com/user-attachments/assets/b16917c6-7591-4ba5-b3af-660adb75b517" />
 
 </div>
-
-> 💡 Coloque a imagem em uma pasta `docs/` (ex.: `docs/screenshot.png`) ou arraste o print
-> direto na caixa de edição do README pelo site do GitHub — ele gera o link automaticamente.
 
 ---
 
@@ -139,17 +135,8 @@ app/src/main/java/com/atividadeum/apptarefas/
 
 ---
 
-## 🎥 Vídeo de demonstração
-
-📺 **YouTube (não listado):** `https://youtu.be/SEU_VIDEO_AQUI`
-
-O vídeo demonstra:
-1. A criação de tarefas;
-2. O funcionamento das notificações no horário programado;
-3. A alternância entre os temas claro e escuro.
-
----
-
 ## 👤 Autor
+
+Lucas Amaral Luciano
 
 Trabalho acadêmico — **Desenvolvimento Mobile**.
